@@ -6,7 +6,7 @@
 - 🏛️ I care about clean structure, tests and automated delivery: Clean Architecture, rich domain models, CI/CD with Bicep and Azure Pipelines
 - 🚢 Most recently worked on a microservices platform for marine war risk insurance (.NET, Azure, Cosmos DB)
 - 🌱 Currently exploring AI with .NET: MCP servers, LLM integration
-- 🌐 Portfolio: [white-plant-07d459103.6.azurestaticapps.net](https://white-plant-07d459103.6.azurestaticapps.net/)
+- 🌐 Portfolio: [viktorvasilevski.dev](https://viktorvasilevski.dev)
 - 📫 Reach me at [viktorvasilevski2@gmail.com](mailto:viktorvasilevski2@gmail.com)
 
 ### Featured project
